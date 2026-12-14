@@ -1,0 +1,8 @@
+{
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "图片缩略",
+    "缩减",
+    "dateview"
+  ]
+}

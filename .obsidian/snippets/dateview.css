@@ -1,0 +1,49 @@
+/* 1. 隐藏那个烦人的 (1) 计数 */
+.dataview.table-view-table th span.small,
+.dataview.table-view-table th .small-text,
+.dataview.table-view-table th small {
+    display: none !important;
+}
+
+/* 2. 左对齐 */
+.dataview.table-view-table th, 
+.dataview.table-view-table td { 
+    text-align: left !important; 
+}
+
+/* 3. 暴力清除所有横线和外边框 */
+.markdown-rendered table.dataview.table-view-table,
+.markdown-rendered table.dataview.table-view-table th, 
+.markdown-rendered table.dataview.table-view-table td { 
+    border-top: none !important; 
+    border-bottom: none !important; 
+    border-left: none !important;
+    border-right: none !important;
+    background-color: transparent !important; /* 确保没有多余的背景色块 */
+}
+
+/* 4. 精准加上列与列之间的竖线 */
+.markdown-rendered table.dataview.table-view-table th:not(:last-child), 
+.markdown-rendered table.dataview.table-view-table td:not(:last-child) { 
+    border-right: 1px solid var(--background-modifier-border) !important; 
+}
+/* 强制表格紧凑，根据内容自适应 */
+.dataview.table-view-table {
+    width: max-content !important; /* 关键：让表格宽度仅包容内容 */
+    max-width: 100% !important;
+    table-layout: auto !important;
+}
+.dataview.table-view-table {
+    width: max-content !important; /* 让表格根据内容自动收缩，不再占满全宽 */
+    margin: 0 auto !important; /* 表格整体居中 */
+}
+/* 让时间列不换行且紧凑 */
+.dataview.table-view-table th:nth-child(3), 
+.dataview.table-view-table td:nth-child(3),
+.dataview.table-view-table th:nth-child(4), 
+.dataview.table-view-table td:nth-child(4),
+.dataview.table-view-table th:nth-child(5), 
+.dataview.table-view-table td:nth-child(5) {
+    width: 10% !important; /* 设为最小，强制收缩 */
+    white-space: nowrap !important;
+}

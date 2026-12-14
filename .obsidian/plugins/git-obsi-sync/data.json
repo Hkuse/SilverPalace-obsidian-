@@ -1,0 +1,10 @@
+{
+  "githubToken": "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",
+  "githubUsername": "Hkuse",
+  "repoName": "obsidian-",
+  "autoSync": true,
+  "syncIntervalMs": 3000,
+  "excludePatterns": [],
+  "lastSyncTime": 1797260663012,
+  "commitMessageTemplate": "sync: {{datetime}}"
+}

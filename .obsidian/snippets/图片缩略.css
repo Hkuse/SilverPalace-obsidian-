@@ -1,0 +1,7 @@
+/* 示例：为图片创建一个高度 400px 的可滚动容器 */
+.markdown-preview-view img,
+.markdown-source-view.mod-cm6 .cm-content img {
+    max-height: 1000px;
+    overflow-y: auto; /* 超出高度时显示垂直滚动条 */
+    display: block; /* 确保滚动条正常显示 */
+}
